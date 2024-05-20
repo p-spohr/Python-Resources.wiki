@@ -1,37 +1,35 @@
-### Einleitung
+### 1 Einleitung
 
-#### [Python Tutorium](https://github.com/p-spohr/Python-Resources/wiki/Python-Tutorium)
+#### 1.1 [Python Tutorium](https://github.com/p-spohr/Python-Resources/wiki/Python-Tutorium)
 
-#### [Informatik 101](https://github.com/p-spohr/Python-Resources/wiki/Informatik-101)
+#### 1.2 [Programmierung 101](https://github.com/p-spohr/Python-Resources/wiki/Informatik-101)
 
-### Set Up
+### 2 Set Up
 
-#### [Anaconda](https://github.com/p-spohr/Python-Resources/wiki/Anaconda)
+#### 2.1 [Anaconda](https://github.com/p-spohr/Python-Resources/wiki/Anaconda)
 
-##### [Environments](https://github.com/p-spohr/Python-Resources/wiki/Environments)
+##### 2.1.1 [Environments](https://github.com/p-spohr/Python-Resources/wiki/Environments)
 
-##### [Jupyter Notebook](https://github.com/p-spohr/Python-Resources/wiki/Jupyter-Notebook)
+##### 2.1.2 [Jupyter Notebook](https://github.com/p-spohr/Python-Resources/wiki/Jupyter-Notebook)
 
-#### [Visual Studio Code](https://github.com/p-spohr/Python-Resources/wiki/Visual-Studio-Code)
+#### 2.2 [Visual Studio Code](https://github.com/p-spohr/Python-Resources/wiki/Visual-Studio-Code)
 
-### Basics
+##### 2.2.1 VS Code Navigation
 
-#### VS Code Navigation
+##### 2.2.2 Customization
 
-#### Kommentare und Docstrings
+### 3 Basics und [Standard Library](https://docs.python.org/3/library/index.html)
 
-#### Variablen und Rechnungen
+#### 3.1 VS Code Navigation
 
-#### Base Datentypen
+#### 3.2 Kommentare und Docstrings
 
-##### Text: str
-##### Numeric: int, float und complex
-##### Sequence: list, tuple und range
-##### Mapping: dict
-##### Set: set und frozenset
-##### Boolean: bool
-##### Binary: bytes, bytearray, memoryview
-##### None: NoneType
+#### 3.3 Variablen und Rechnungen
 
+#### 3.4 Built-in Datentypen
+
+### 4 Basis Funktionen
+
+### 5 Benutzerbedingte Funktionen
 
 
