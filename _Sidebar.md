@@ -2,7 +2,22 @@
 
 #### 1.1 [Python Tutorium](https://github.com/p-spohr/Python-Resources/wiki/Python-Tutorium)
 
-#### 1.2 [Programmierung 101](https://github.com/p-spohr/Python-Resources/wiki/Informatik-101)
+<details>
+<summary> Los geht's! </summary>
+1. Organisatorisches <br>
+2. Terminplan <br>
+3. Ziele
+</details>
+
+
+#### 1.2 [Python Programmierung 101](https://github.com/p-spohr/Python-Resources/wiki/Informatik-101)
+
+<details>
+<summary> Pythonista? </summary>
+1. Warum sollte ich Python lernen? <br>
+2. Umfangreiche Beispiele <br>
+3. Weitere Lektüre
+</details>
 
 ---
 
