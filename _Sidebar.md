@@ -42,10 +42,10 @@
 
 ### 4 Advanced [Standard Library](https://docs.python.org/3/library/index.html)
 
-#### 4.1 String Operations
+#### 4.1 String Bearbeitung
 
-#### 4.2 Regular Expressions
+#### 4.2 reguläre Ausdrücke
 
-#### 4.3 File Handling
+#### 4.3 Dateien Verwaltung
 
-#### 4.4 Data Persistence
+#### 4.4 Datenmanagement
