@@ -1,1 +1,6 @@
-Welcome to the Python-Resources wiki!
+# Organization
+
+# Time
+
+# Skills
+
