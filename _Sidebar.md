@@ -46,7 +46,7 @@
 
 #### 4.1 String Bearbeitung
 
-#### 4.2 reguläre Ausdrücke
+#### 4.2 Reguläre Ausdrücke
 
 #### 4.3 Dateien Verwaltung
 
