@@ -1,6 +1,6 @@
 # Welcome to the Python Tutorium wiki!
 
 
-- [ ] Write the press release
-- [ ] Update the website
-- [ ] Contact the media
+- [x] Everything in one place!
+- [x] Easy to clone!
+- [x] Plenty of examples!
