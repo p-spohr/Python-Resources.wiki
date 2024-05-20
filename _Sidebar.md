@@ -40,6 +40,8 @@
 
 #### 3.8 Benutzerbedingte Funktionen
 
+---
+
 ### 4 Advanced [Standard Library](https://docs.python.org/3/library/index.html)
 
 #### 4.1 String Bearbeitung
