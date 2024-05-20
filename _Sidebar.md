@@ -10,15 +10,9 @@
 
 #### 2.1 [Anaconda](https://github.com/p-spohr/Python-Resources/wiki/Anaconda)
 
-##### 2.1.1 [Environments](https://github.com/p-spohr/Python-Resources/wiki/Environments)
+#### 2.2 [Jupyter Notebook](https://github.com/p-spohr/Python-Resources/wiki/Jupyter-Notebook)
 
-##### 2.1.2 [Jupyter Notebook](https://github.com/p-spohr/Python-Resources/wiki/Jupyter-Notebook)
-
-#### 2.2 [Visual Studio Code](https://github.com/p-spohr/Python-Resources/wiki/Visual-Studio-Code)
-
-##### 2.2.1 VS Code Navigation
-
-##### 2.2.2 Customization
+#### 2.3 [Visual Studio Code](https://github.com/p-spohr/Python-Resources/wiki/Visual-Studio-Code)
 
 ---
 
